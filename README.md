@@ -63,9 +63,9 @@ Running against the caption file `NightOfTheLivingDead.mcc` demonstrates decodin
 Building the Caption Inspector Executable Locally with MOV Support
 ------------------------------------------------------------------
 
-Caption Inspector requires the inclusion of the [GPAC][https://gpac.wp.imt.fr/] Library. Specifically a modified library of GPAC which
-gets linked as a shared object is required. This library is located [here][https://github.com/Comcast/gpac-caption-extractor] and must be pulled and built.
-Once the GPAC library has been built the same instructions are used as above.
+MOV support requires a modified version of the [GPAC](https://gpac.io/) library.
+Clone and build [Comcast's GPAC fork](https://github.com/Comcast/gpac-caption-extractor),
+then run `make ci_with_gpac` in the Caption Inspector directory to link the shared library.
 
 ```
 git clone https://github.com/Comcast/gpac-caption-extractor.git
